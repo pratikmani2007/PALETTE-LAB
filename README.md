@@ -8,10 +8,7 @@ PALETTE LAB is a browser-native creative colour utility and visual exploration w
 
 ## Links
 
-- **Live Demo:** `[Add your live demo URL here]`
-- **GitHub Repository:** `[Add your repository URL here]`
-- **Portfolio / Website:** `[Add your portfolio URL here]`
-- **Design Notes / Case Study:** `[Add optional link here]`
+- **Live Demo:** `https://palette-lab-chi.vercel.app/`
 
 ---
 
