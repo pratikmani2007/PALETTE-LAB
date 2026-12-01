@@ -129,8 +129,3 @@ src/
    ```
    The production bundle will be output to the `dist/` directory.
 
----
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
