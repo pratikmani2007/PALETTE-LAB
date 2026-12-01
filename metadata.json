@@ -1,0 +1,6 @@
+{
+  "name": "PALETTE LAB",
+  "description": "Professional Colour Palette Generator & Visual Exploration Workspace",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
